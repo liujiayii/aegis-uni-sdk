@@ -1,0 +1,7 @@
+# esbuild 的 postinstall 只是下载平台二进制，而现代 esbuild 已通过 optionalDependencies
+# 分发 @esbuild/<platform> 预编译包，无需执行构建脚本。显式声明拒绝以消除安装告警。
+allowBuilds:
+  esbuild: false
+
+shellEmulator: true
+trustPolicy: no-downgrade

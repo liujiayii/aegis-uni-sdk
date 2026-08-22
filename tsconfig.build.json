@@ -1,0 +1,14 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "rootDir": "src",
+    "declaration": true,
+    "noEmit": false,
+    "outDir": "dist",
+
+    // ⚠️ 硬约束，别改成 true：产物里的 `// #ifdef` 注释就是条件编译的载体。
+    // 一旦注释被剥掉，uni-app 无法在编译期分流，微信端会把官方 SDK 和自研实现双份打进包。
+    "removeComments": false
+  },
+  "include": ["src"]
+}

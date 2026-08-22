@@ -1,0 +1,6 @@
+# 统一换行为 LF：产物可能在 Windows 本地构建并发布，CRLF 混进 dist 会造成
+# 与 CI（Linux）产物不一致，也和 .editorconfig 的 end_of_line = lf 冲突。
+* text=auto eol=lf
+
+# 锁文件由 pnpm 生成，diff 噪音大且无需评审
+pnpm-lock.yaml -diff linguist-generated=true
